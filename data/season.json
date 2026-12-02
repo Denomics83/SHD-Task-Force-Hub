@@ -1,28 +1,64 @@
 {
-  "id": "y8s3-red-horizon",
-  "name": "Red Horizon",
-  "yearSeason": "Year 8 Season 3",
-  "started": "2026-08-27",
-  "patch": "Y8S3.2 (15 Oct 2026)",
-  "summary": "Year 8 Season 3: Red Horizon (started 27 Aug 2026, no end date announced). Current patch TU Y8S3.2 (15 Oct 2026) added Red Moon Unleashed, the Creator Collaboration and the Georgetown Dead Zone classified assignment.",
-  "theme": "Add the season theme here",
+  "id": "y8s4-spearfall",
+  "name": "Spearfall",
+  "yearSeason": "Year 8 Season 4",
+  "started": "2026-11-26",
+  "ends": "2027-03-16T08:00:00Z",
+  "patch": "TU Y8S4 (26 Nov 2026)",
+  "summary": "Year 8 Season 4: Spearfall (started 26 Nov 2026). Season end of 16 Mar 2027 comes from ProtoTrack's reading of the in-game schedule (PC live build, 26 Nov 2026); Ubisoft has not published an end date. Adds Legendary difficulty on four more main missions, a reworked Escalation (4 Tiers, 3 Directives), Prototype Augment selection and Schematics, crossplay, and the Black Tusk Razorback Salvage Classified Assignment on 16 Feb 2027.",
+  "theme": "White Tusk are handing prototype tech to hostile factions across Washington, D.C.",
   "manhunts": [
-    { "title": "Season Manhunt arc", "status": "Active", "blurb": "Follow the in-game Manhunt board for the current target chain. Rewards rotate with season track." },
-    { "title": "Legacy Manhunts", "status": "Available", "blurb": "Prior season manhunts remain for exotic / cosmetic catch-up — check difficulty before Hardcore runs." }
+    {
+      "title": "Season Manhunt",
+      "status": "Active",
+      "blurb": "Scout 1 and Scout 2 are live. Open the map's Manhunt panel; each Scout hides three tasks behind clues. The climax mission details have not been published yet."
+    },
+    {
+      "title": "Legacy Manhunts",
+      "status": "Available",
+      "blurb": "Earlier season manhunts stay available for exotic and cosmetic catch-up."
+    }
   ],
   "maps": [
-    { "title": "Washington D.C.", "blurb": "Core open world + strongholds. SHD caches per character — use division2map.com." },
-    { "title": "New York (WoNY)", "blurb": "Caches show as ? icons. Level with care on Hardcore." },
-    { "title": "Countdown / Summit / Descent", "blurb": "Farm loops for targeted loot and XP. Confirm Descent death rules before Hardcore trust." }
+    {
+      "title": "Washington D.C.",
+      "blurb": "Legendary Global Difficulty is available in Washington, D.C. only. White Tusk can ambush you in the open world, and Kill Squads join Retaliations."
+    },
+    {
+      "title": "Legendary missions",
+      "blurb": "Air & Space Museum, Space Administration HQ, Grand Washington Hotel and ViewPoint Museum now have Legendary difficulty. Pick the Main Mission version in the AR panel, then Legendary."
+    },
+    {
+      "title": "Escalation",
+      "blurb": "Pick a Directive (Marked, Core Build or Collaboration) and a Tier (4 Tiers). Entry is free; finish at a Tier's Rating cap to unlock the next."
+    }
   ],
   "modifiers": [
-    { "title": "Brand-set rework", "blurb": "Red Horizon changed brand 1/2/3 bonuses — rebuild around current tooltips, not old spreadsheets." },
-    { "title": "Seasonal modifiers", "blurb": "Check Global Events / League panels in-game for the active weekly modifier set." },
-    { "title": "Hardcore reminder", "blurb": "No fire chem / cluster self-damage. Keener hacks skills — pack a non-skill fallback." }
+    {
+      "title": "Unknown Technologies",
+      "blurb": "Global modifier with a five-segment Enhancement Track. Segments I and II are live; III, IV and V unlock with Y8S4.1, Y8S4.2 and Y8S4.3 (Ubisoft has not given dates)."
+    },
+    {
+      "title": "Contra-Augments",
+      "blurb": "Hostile enemies carry Echo, Amalgam, Quantum or Anomaly. Shoot the highlighted weak point while the charge bar boots to cancel it."
+    },
+    {
+      "title": "Frequency Patterns",
+      "blurb": "Cancelling Contra-Augments fills a five-slot Matrix that powers your Active Modifier: Advanced Lethality, Mirrored Sabotage or Mirrored Boost."
+    }
   ],
   "sources": [
-    { "label": "ProtoTrack Seasonal Calendar (updated 21 Oct 2026)", "url": "https://prototrack.gg/seasonal-calendar.php" },
-    { "label": "Ubisoft: Red Horizon", "url": "https://www.ubisoft.com/en-gb/game/the-division/the-division-2/news-updates/4mrYiFPIyKpzpoqshDQk80" },
-    { "label": "Ubisoft: TU Y8S3.2 release notes", "url": "https://www.ubisoft.com/en-us/game/the-division/news-updates/7uzKuy4iB0MtOJfsXAr3TO/tuy8s32-red-moon-unleashed-creator-collaboration-escalation-updates-more" }
+    {
+      "label": "Ubisoft: Spearfall launch article (26 Nov 2026)",
+      "url": "https://news.ubisoft.com/en-us/article/7A3TP0iVVCjafKPmuTTLoS/the-division-2-spearfall-white-tusk-invades-washington-dc-crossplay-available-now-and-more"
+    },
+    {
+      "label": "Ubisoft Spearfall patch notes, published 25 Nov 2026 (via SteamPeaks mirror)",
+      "url": "https://steampeaks.com/patchnotes/note/2026589"
+    },
+    {
+      "label": "ProtoTrack Seasonal Calendar (checked 2 Dec 2026)",
+      "url": "https://prototrack.gg/seasonal-calendar.php"
+    }
   ]
 }

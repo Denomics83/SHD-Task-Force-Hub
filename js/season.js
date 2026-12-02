@@ -261,10 +261,11 @@
   }
 
   function modTile(item, group) {
+    var iconGroup = (item && item.iconGroup) || group;
     var lines = JSON.stringify(shortLines(item)).replace(/"/g, "&quot;");
     return (
       '<button type="button" class="mod-tile" aria-expanded="false" data-lines="' + lines + '">' +
-      '<span class="mod-ring">' + modIcon(item.name, group) + "</span>" +
+      '<span class="mod-ring">' + modIcon(item.name, iconGroup) + "</span>" +
       '<span class="mod-name">' + STF.esc(item.name) + "</span></button>"
     );
   }
@@ -289,23 +290,58 @@
     var sources = (doc.sources || []).map(function (src) {
       return '<li><a href="' + STF.esc(src.url) + '" target="_blank" rel="noopener">' + STF.esc(src.label) + "</a></li>";
     }).join("");
-    return sections +
-      '<section class="reward-block"><h2 class="mod-label">Sources</h2><ul class="reward-sources">' + sources + "</ul>" +
-      (doc.note ? '<p class="src-line">' + STF.esc(doc.note) + "</p>" : "") +
-      "</section>";
+    var tail = "";
+    if (sources || doc.note) {
+      tail = '<section class="reward-block">' +
+        (sources ? '<h2 class="mod-label">Sources</h2><ul class="reward-sources">' + sources + "</ul>" : "") +
+        (doc.note ? '<p class="src-line">' + STF.esc(doc.note) + "</p>" : "") +
+        "</section>";
+    }
+    return sections + tail;
   }
 
   function modifiersHTML(data) {
+    data = data || {};
     var byName = {};
-    (data.passives || []).concat(data.hostiles || []).forEach(function (item) { byName[item.name] = item; });
+    (data.passives || []).concat(data.hostiles || []).forEach(function (item) {
+      if (item && item.name) byName[item.name] = item;
+    });
     var used = {};
     var groups = MOD_GROUPS.map(function (group) {
       var items = group.names.map(function (name) { return byName[name]; }).filter(Boolean);
       items.forEach(function (item) { used[item.name] = 1; });
       return modSection(group.label, items);
     }).join("");
-    var rest = (data.passives || []).filter(function (item) { return !used[item.name]; });
+
+    var rest = [];
+    var seen = {};
+    function addRest(item, iconGroup) {
+      if (!item || !item.name || used[item.name] || seen[item.name]) return;
+      seen[item.name] = 1;
+      if (!iconGroup) {
+        rest.push(item);
+        return;
+      }
+      rest.push({
+        name: item.name,
+        effect: item.effect,
+        description: item.description,
+        guide: item.guide,
+        iconGroup: iconGroup
+      });
+    }
+    (data.passives || []).forEach(function (item) { addRest(item); });
+    (data.hostiles || []).forEach(function (item) { addRest(item, "Hostile"); });
+
+    var intro = "";
+    var globalMod = data.global;
+    if (globalMod && globalMod.name && !used[globalMod.name]) {
+      intro = '<p class="mod-blurb"><strong>' + STF.esc(globalMod.name) + ".</strong> " +
+        STF.esc(globalMod.effect || globalMod.description || "") + "</p>";
+    }
+
     return (
+      intro +
       modSection("", data.actives || []) +
       groups +
       modSection(rest.length ? "More" : "", rest)
