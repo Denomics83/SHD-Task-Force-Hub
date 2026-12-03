@@ -1,43 +1,16 @@
 {
   "source": "https://prototrack.gg/",
   "sourceName": "ProtoTrack.gg",
-  "lootDate": "2026-12-02",
+  "lootDate": "2026-12-03",
   "weekOf": "2026-12-01",
   "weekEnd": "2026-12-07",
-  "updated": "2026-12-02T06:52",
-  "note": "Escalation targeted loot for 2026-12-02 (rotation week 2026-12-01 to 2026-12-07, daily reset 08:00 UTC). Dark Zone targeted loot is not on the ProtoTrack board.",
+  "updated": "2026-12-03T10:12",
+  "note": "Escalation targeted loot for 2026-12-03 (rotation week 2026-12-01 to 2026-12-07, daily reset 08:00 UTC). Dark Zone targeted loot is not on the ProtoTrack board.",
   "escalations": [
     {
       "mission": "Wall Street",
       "faction": "Rikers",
       "missionIcon": "assets/icons/factions/rikers.png",
-      "loot": "Urban Lookout",
-      "kind": "brand",
-      "slug": "brand-urban-lookout",
-      "icon": "assets/icons/brands/urbanlookout.png"
-    },
-    {
-      "mission": "Roosevelt Island",
-      "faction": "Outcasts",
-      "missionIcon": "assets/icons/factions/outcasts.png",
-      "loot": "Electrique",
-      "kind": "brand",
-      "slug": "electrique",
-      "icon": "assets/icons/brands/electrique.png"
-    },
-    {
-      "mission": "DCD Headquarters",
-      "faction": "Outcasts",
-      "missionIcon": "assets/icons/factions/outcasts.png",
-      "loot": "Umbra Initiative",
-      "kind": "gearset",
-      "slug": "umbra-initiative",
-      "icon": "assets/icons/gearsets/umbra-initiative.png"
-    },
-    {
-      "mission": "Air & Space Museum",
-      "faction": "True Sons",
-      "missionIcon": "assets/icons/factions/true-sons.png",
       "loot": "Ongoing Directive",
       "kind": "gearset",
       "slug": "ongoing-directive",
@@ -45,31 +18,59 @@
       "priority": true
     },
     {
+      "mission": "Roosevelt Island",
+      "faction": "Outcasts",
+      "missionIcon": "assets/icons/factions/outcasts.png",
+      "loot": "Lengmo",
+      "kind": "brand",
+      "slug": "lengmo",
+      "icon": "assets/icons/brands/lengmo.png"
+    },
+    {
+      "mission": "DCD Headquarters",
+      "faction": "Outcasts",
+      "missionIcon": "assets/icons/factions/outcasts.png",
+      "loot": "Tipping Scales",
+      "kind": "gearset",
+      "slug": "tipping-scales",
+      "icon": "assets/icons/gearsets/tipping-scales.png",
+      "priority": true
+    },
+    {
+      "mission": "Air & Space Museum",
+      "faction": "True Sons",
+      "missionIcon": "assets/icons/factions/true-sons.png",
+      "loot": "Shotgun",
+      "kind": "weapon",
+      "slug": "shotgun",
+      "icon": "assets/icons/weapons/shotgun.png"
+    },
+    {
       "mission": "District Union Arena",
       "faction": "Hyenas",
       "missionIcon": "assets/icons/factions/hyenas.png",
-      "loot": "Field General",
-      "kind": "unknown",
-      "slug": "",
-      "icon": "assets/icons/loot/generic.svg"
+      "loot": "Grupo Sombra S.A.",
+      "kind": "brand",
+      "slug": "grupo",
+      "icon": "assets/icons/brands/grupo.png"
     }
   ],
   "protoCaches": [
     {
       "cache": "Prototype Gear Cache",
       "cacheIcon": "assets/icons/loot/generic.svg",
-      "loot": "Kneepads",
+      "loot": "Chest Pieces",
       "kind": "slot",
-      "slug": "kneepads",
-      "icon": "assets/icons/caches/kneepads.png"
+      "slug": "chest",
+      "icon": "assets/icons/caches/chest.png"
     },
     {
       "cache": "Prototype Weapon Cache",
       "cacheIcon": "assets/icons/loot/generic.svg",
-      "loot": "Assault Rifles",
+      "loot": "Rifles",
       "kind": "weapon",
-      "slug": "assault-rifle",
-      "icon": "assets/icons/weapons/assault-rifle.png"
+      "slug": "rifle",
+      "icon": "assets/icons/weapons/rifle.png"
     }
   ],
   "darkZone": [
