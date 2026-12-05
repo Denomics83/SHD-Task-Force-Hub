@@ -1,24 +1,32 @@
 {
   "source": "https://prototrack.gg/",
   "sourceName": "ProtoTrack.gg",
-  "lootDate": "2026-12-04",
+  "lootDate": "2026-12-05",
   "weekOf": "2026-12-01",
   "weekEnd": "2026-12-07",
-  "updated": "2026-12-04T16:57",
-  "note": "Escalation targeted loot for 2026-12-04 (rotation week 2026-12-01 to 2026-12-07, daily reset 08:00 UTC). Dark Zone targeted loot is not on the ProtoTrack board.",
+  "updated": "2026-12-05T17:10",
+  "note": "Escalation targeted loot for 2026-12-05 (rotation week 2026-12-01 to 2026-12-07, daily reset 08:00 UTC). Dark Zone targeted loot is not on the ProtoTrack board.",
   "escalations": [
     {
       "mission": "Wall Street",
       "faction": "Rikers",
       "missionIcon": "assets/icons/factions/rikers.png",
-      "loot": "Airaldi Holdings",
-      "kind": "brand",
-      "slug": "airaldi",
-      "icon": "assets/icons/brands/airaldi.png",
-      "priority": true
+      "loot": "Kneepad",
+      "kind": "slot",
+      "slug": "kneepads",
+      "icon": "assets/icons/caches/kneepads.png"
     },
     {
       "mission": "Roosevelt Island",
+      "faction": "Outcasts",
+      "missionIcon": "assets/icons/factions/outcasts.png",
+      "loot": "Virtuoso",
+      "kind": "gearset",
+      "slug": "gearset-virtuoso",
+      "icon": "assets/icons/gearsets/virtuoso.png"
+    },
+    {
+      "mission": "DCD Headquarters",
       "faction": "Outcasts",
       "missionIcon": "assets/icons/factions/outcasts.png",
       "loot": "Petrov Defense Group",
@@ -27,42 +35,32 @@
       "icon": "assets/icons/brands/petrov.png"
     },
     {
-      "mission": "DCD Headquarters",
-      "faction": "Outcasts",
-      "missionIcon": "assets/icons/factions/outcasts.png",
-      "loot": "Ember Engine",
-      "kind": "gearset",
-      "slug": "gearset-ember-engine",
-      "icon": "assets/icons/gearsets/emberengine.png"
-    },
-    {
       "mission": "Air & Space Museum",
       "faction": "True Sons",
       "missionIcon": "assets/icons/factions/true-sons.png",
-      "loot": "Shiny Monkey Gear",
-      "kind": "brand",
-      "slug": "brand-shiny-monkey-gear",
-      "icon": "assets/icons/brands/shinymonkeygear.png"
+      "loot": "Holster",
+      "kind": "slot",
+      "slug": "holster",
+      "icon": "assets/icons/caches/holster.png"
     },
     {
       "mission": "District Union Arena",
       "faction": "Hyenas",
       "missionIcon": "assets/icons/factions/hyenas.png",
-      "loot": "Strikers Battlegear",
-      "kind": "gearset",
-      "slug": "strikers-battlegear",
-      "icon": "assets/icons/gearsets/strikers-battlegear.png",
-      "priority": true
+      "loot": "Zwiadowka Sp. z o.o",
+      "kind": "brand",
+      "slug": "zwiadowka",
+      "icon": "assets/icons/brands/zwiadowka.png"
     }
   ],
   "protoCaches": [
     {
       "cache": "Prototype Gear Cache",
       "cacheIcon": "assets/icons/loot/generic.svg",
-      "loot": "Backpacks",
+      "loot": "Holsters",
       "kind": "slot",
-      "slug": "backpack",
-      "icon": "assets/icons/caches/backpack.png"
+      "slug": "holster",
+      "icon": "assets/icons/caches/holster.png"
     },
     {
       "cache": "Prototype Weapon Cache",
