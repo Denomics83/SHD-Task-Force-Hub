@@ -1,74 +1,74 @@
 {
   "source": "https://prototrack.gg/",
   "sourceName": "ProtoTrack.gg",
-  "lootDate": "2026-12-05",
+  "lootDate": "2026-12-06",
   "weekOf": "2026-12-01",
   "weekEnd": "2026-12-07",
-  "updated": "2026-12-05T17:10",
-  "note": "Escalation targeted loot for 2026-12-05 (rotation week 2026-12-01 to 2026-12-07, daily reset 08:00 UTC). Dark Zone targeted loot is not on the ProtoTrack board.",
+  "updated": "2026-12-06T17:04",
+  "note": "Escalation targeted loot for 2026-12-06 (rotation week 2026-12-01 to 2026-12-07, daily reset 08:00 UTC). Dark Zone targeted loot is not on the ProtoTrack board.",
   "escalations": [
     {
       "mission": "Wall Street",
       "faction": "Rikers",
       "missionIcon": "assets/icons/factions/rikers.png",
-      "loot": "Kneepad",
-      "kind": "slot",
-      "slug": "kneepads",
-      "icon": "assets/icons/caches/kneepads.png"
+      "loot": "China Light Industries",
+      "kind": "brand",
+      "slug": "china-light",
+      "icon": "assets/icons/brands/china-light.png"
     },
     {
       "mission": "Roosevelt Island",
       "faction": "Outcasts",
       "missionIcon": "assets/icons/factions/outcasts.png",
-      "loot": "Virtuoso",
-      "kind": "gearset",
-      "slug": "gearset-virtuoso",
-      "icon": "assets/icons/gearsets/virtuoso.png"
+      "loot": "Skill Mods",
+      "kind": "unknown",
+      "slug": "",
+      "icon": "assets/icons/loot/generic.svg"
     },
     {
       "mission": "DCD Headquarters",
       "faction": "Outcasts",
       "missionIcon": "assets/icons/factions/outcasts.png",
-      "loot": "Petrov Defense Group",
-      "kind": "brand",
-      "slug": "petrov",
-      "icon": "assets/icons/brands/petrov.png"
+      "loot": "Gear Mods",
+      "kind": "unknown",
+      "slug": "",
+      "icon": "assets/icons/loot/generic.svg"
     },
     {
       "mission": "Air & Space Museum",
       "faction": "True Sons",
       "missionIcon": "assets/icons/factions/true-sons.png",
-      "loot": "Holster",
+      "loot": "Gloves",
       "kind": "slot",
-      "slug": "holster",
-      "icon": "assets/icons/caches/holster.png"
+      "slug": "gloves",
+      "icon": "assets/icons/caches/gloves.png"
     },
     {
       "mission": "District Union Arena",
       "faction": "Hyenas",
       "missionIcon": "assets/icons/factions/hyenas.png",
-      "loot": "Zwiadowka Sp. z o.o",
+      "loot": "Palisade Steelworks",
       "kind": "brand",
-      "slug": "zwiadowka",
-      "icon": "assets/icons/brands/zwiadowka.png"
+      "slug": "palisade",
+      "icon": "assets/icons/brands/palisade.png"
     }
   ],
   "protoCaches": [
     {
       "cache": "Prototype Gear Cache",
       "cacheIcon": "assets/icons/loot/generic.svg",
-      "loot": "Holsters",
+      "loot": "Gloves",
       "kind": "slot",
-      "slug": "holster",
-      "icon": "assets/icons/caches/holster.png"
+      "slug": "gloves",
+      "icon": "assets/icons/caches/gloves.png"
     },
     {
       "cache": "Prototype Weapon Cache",
       "cacheIcon": "assets/icons/loot/generic.svg",
-      "loot": "Assault Rifles",
+      "loot": "Rifles",
       "kind": "weapon",
-      "slug": "assault-rifle",
-      "icon": "assets/icons/weapons/assault-rifle.png"
+      "slug": "rifle",
+      "icon": "assets/icons/weapons/rifle.png"
     }
   ],
   "darkZone": [
