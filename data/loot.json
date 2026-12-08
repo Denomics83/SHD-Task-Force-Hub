@@ -1,74 +1,74 @@
 {
   "source": "https://prototrack.gg/",
   "sourceName": "ProtoTrack.gg",
-  "lootDate": "2026-12-07",
-  "weekOf": "2026-12-01",
-  "weekEnd": "2026-12-07",
-  "updated": "2026-12-07T21:50",
-  "note": "Escalation targeted loot for 2026-12-07 (rotation week 2026-12-01 to 2026-12-07, daily reset 08:00 UTC). Dark Zone targeted loot is not on the ProtoTrack board.",
+  "lootDate": "2026-12-08",
+  "weekOf": "2026-12-08",
+  "weekEnd": "2026-12-14",
+  "updated": "2026-12-08T20:22",
+  "note": "Escalation targeted loot for 2026-12-08 (rotation week 2026-12-08 to 2026-12-14, daily reset 08:00 UTC). Dark Zone targeted loot is not on the ProtoTrack board.",
   "escalations": [
     {
-      "mission": "Wall Street",
-      "faction": "Rikers",
-      "missionIcon": "assets/icons/factions/rikers.png",
-      "loot": "Brazos de Arcabuz",
+      "mission": "Stranded Tanker",
+      "faction": "Cleaners",
+      "missionIcon": "assets/icons/factions/cleaners.png",
+      "loot": "5.11 Tactical",
       "kind": "brand",
-      "slug": "brazos",
-      "icon": "assets/icons/brands/brazos.png"
+      "slug": "511-tactical",
+      "icon": "assets/icons/brands/511-tactical.png"
     },
     {
-      "mission": "Roosevelt Island",
-      "faction": "Outcasts",
-      "missionIcon": "assets/icons/factions/outcasts.png",
-      "loot": "Petrov Defense Group",
+      "mission": "ViewPoint Museum",
+      "faction": "True Sons",
+      "missionIcon": "assets/icons/factions/true-sons.png",
+      "loot": "Breaking Point",
+      "kind": "gearset",
+      "slug": "breaking-point",
+      "icon": "assets/icons/gearsets/breaking-point.png"
+    },
+    {
+      "mission": "Jefferson Trade Center",
+      "faction": "Hyenas",
+      "missionIcon": "assets/icons/factions/hyenas.png",
+      "loot": "Cavalier",
+      "kind": "gearset",
+      "slug": "cavalier",
+      "icon": "assets/icons/gearsets/cavalier.png"
+    },
+    {
+      "mission": "Bank Headquarters",
+      "faction": "Hyenas",
+      "missionIcon": "assets/icons/factions/hyenas.png",
+      "loot": "Uzina Getica",
       "kind": "brand",
-      "slug": "petrov",
-      "icon": "assets/icons/brands/petrov.png"
+      "slug": "uzina-getica",
+      "icon": "assets/icons/brands/uzina-getica.png"
     },
     {
       "mission": "DCD Headquarters",
       "faction": "Outcasts",
       "missionIcon": "assets/icons/factions/outcasts.png",
-      "loot": "Providence Defense",
-      "kind": "brand",
-      "slug": "providence",
-      "icon": "assets/icons/brands/providence.png"
-    },
-    {
-      "mission": "Air & Space Museum",
-      "faction": "True Sons",
-      "missionIcon": "assets/icons/factions/true-sons.png",
-      "loot": "Assault Rifle",
-      "kind": "weapon",
-      "slug": "assault-rifle",
-      "icon": "assets/icons/weapons/assault-rifle.png"
-    },
-    {
-      "mission": "District Union Arena",
-      "faction": "Hyenas",
-      "missionIcon": "assets/icons/factions/hyenas.png",
-      "loot": "Hard Wired",
-      "kind": "gearset",
-      "slug": "hard-wired",
-      "icon": "assets/icons/gearsets/hard-wired.png"
+      "loot": "Holster",
+      "kind": "slot",
+      "slug": "holster",
+      "icon": "assets/icons/caches/holster.png"
     }
   ],
   "protoCaches": [
     {
       "cache": "Prototype Gear Cache",
       "cacheIcon": "assets/icons/loot/generic.svg",
-      "loot": "Holsters",
+      "loot": "Chest Pieces",
       "kind": "slot",
-      "slug": "holster",
-      "icon": "assets/icons/caches/holster.png"
+      "slug": "chest",
+      "icon": "assets/icons/caches/chest.png"
     },
     {
       "cache": "Prototype Weapon Cache",
       "cacheIcon": "assets/icons/loot/generic.svg",
-      "loot": "MMRs",
+      "loot": "Rifles",
       "kind": "weapon",
-      "slug": "mmr",
-      "icon": "assets/icons/weapons/mmr.png"
+      "slug": "rifle",
+      "icon": "assets/icons/weapons/rifle.png"
     }
   ],
   "darkZone": [
