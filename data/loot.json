@@ -1,74 +1,74 @@
 {
   "source": "https://prototrack.gg/",
   "sourceName": "ProtoTrack.gg",
-  "lootDate": "2026-12-08",
+  "lootDate": "2026-12-10",
   "weekOf": "2026-12-08",
   "weekEnd": "2026-12-14",
-  "updated": "2026-12-08T20:22",
-  "note": "Escalation targeted loot for 2026-12-08 (rotation week 2026-12-08 to 2026-12-14, daily reset 08:00 UTC). Dark Zone targeted loot is not on the ProtoTrack board.",
+  "updated": "2026-12-09T23:25",
+  "note": "Escalation targeted loot for 2026-12-10 (rotation week 2026-12-08 to 2026-12-14, daily reset 08:00 UTC). Dark Zone targeted loot is not on the ProtoTrack board.",
   "escalations": [
     {
       "mission": "Stranded Tanker",
       "faction": "Cleaners",
       "missionIcon": "assets/icons/factions/cleaners.png",
-      "loot": "5.11 Tactical",
-      "kind": "brand",
-      "slug": "511-tactical",
-      "icon": "assets/icons/brands/511-tactical.png"
+      "loot": "Ortiz Exuro",
+      "kind": "gearset",
+      "slug": "ortiz-exuro",
+      "icon": "assets/icons/gearsets/ortiz-exuro.png"
     },
     {
       "mission": "ViewPoint Museum",
       "faction": "True Sons",
       "missionIcon": "assets/icons/factions/true-sons.png",
-      "loot": "Breaking Point",
-      "kind": "gearset",
-      "slug": "breaking-point",
-      "icon": "assets/icons/gearsets/breaking-point.png"
+      "loot": "China Light Industries",
+      "kind": "brand",
+      "slug": "china-light",
+      "icon": "assets/icons/brands/china-light.png"
     },
     {
       "mission": "Jefferson Trade Center",
       "faction": "Hyenas",
       "missionIcon": "assets/icons/factions/hyenas.png",
-      "loot": "Cavalier",
-      "kind": "gearset",
-      "slug": "cavalier",
-      "icon": "assets/icons/gearsets/cavalier.png"
+      "loot": "Petrov Defense Group",
+      "kind": "brand",
+      "slug": "petrov",
+      "icon": "assets/icons/brands/petrov.png"
     },
     {
       "mission": "Bank Headquarters",
       "faction": "Hyenas",
       "missionIcon": "assets/icons/factions/hyenas.png",
-      "loot": "Uzina Getica",
+      "loot": "Edelweiss GPz",
       "kind": "brand",
-      "slug": "uzina-getica",
-      "icon": "assets/icons/brands/uzina-getica.png"
+      "slug": "brand-edelweiss-gpz",
+      "icon": "assets/icons/brands/edelweissgpz.png"
     },
     {
       "mission": "DCD Headquarters",
       "faction": "Outcasts",
       "missionIcon": "assets/icons/factions/outcasts.png",
-      "loot": "Holster",
-      "kind": "slot",
-      "slug": "holster",
-      "icon": "assets/icons/caches/holster.png"
+      "loot": "Aegis",
+      "kind": "gearset",
+      "slug": "aegis",
+      "icon": "assets/icons/gearsets/aegis.png"
     }
   ],
   "protoCaches": [
     {
       "cache": "Prototype Gear Cache",
       "cacheIcon": "assets/icons/loot/generic.svg",
-      "loot": "Chest Pieces",
+      "loot": "Holsters",
       "kind": "slot",
-      "slug": "chest",
-      "icon": "assets/icons/caches/chest.png"
+      "slug": "holster",
+      "icon": "assets/icons/caches/holster.png"
     },
     {
       "cache": "Prototype Weapon Cache",
       "cacheIcon": "assets/icons/loot/generic.svg",
-      "loot": "Rifles",
+      "loot": "Shotguns",
       "kind": "weapon",
-      "slug": "rifle",
-      "icon": "assets/icons/weapons/rifle.png"
+      "slug": "shotgun",
+      "icon": "assets/icons/weapons/shotgun.png"
     }
   ],
   "darkZone": [
