@@ -1,7 +1,7 @@
 {
   "season": "Year 8 Season 4 — Spearfall",
-  "checked": "2026-12-09",
-  "note": "Scout 1 went live with the season on 26 Nov 2026, Scout 2 on 1 Dec 2026, and Scout 3 on 8 Dec 2026. Scout 1 is cross-checked between Rat Blastards and KeenGamer, Scout 2 between Destructoid and Prima Games, and Scout 3 between Rat Blastards and Destructoid. The total number of Scouts and the climax task have not been published yet.",
+  "checked": "2026-12-16",
+  "note": "Scout 1 went live with the season on 26 Nov 2026, Scout 2 on 1 Dec 2026, and Scout 3 on 8 Dec 2026. Scout 1 is cross-checked between Rat Blastards and KeenGamer, Scout 2 between Destructoid and Prima Games, and Scout 3 between Rat Blastards and Destructoid. Scout 4 (HVT 1) went live on 15 Dec 2026 and is cross-checked between Rat Blastards and Destructoid. The total number of Scouts and the climax task have not been published yet.",
   "weeks": [
     {
       "week": 1,
@@ -41,6 +41,19 @@
       ],
       "source": "https://www.ratblastards.com/guides/scout-objectives",
       "sourceName": "Rat Blastards (checked 9 Dec 2026); Destructoid, 8 Dec 2026"
+    },
+    {
+      "week": 4,
+      "scout": "Scout 4 — HVT 1",
+      "date": "2026-12-15",
+      "confirmed": "ratblastards+destructoid",
+      "tasks": [
+        "Eliminate 5 elite Black Tusk.",
+        "Destroy 2 Warhound Convoys in West Potomac Park.",
+        "Complete the Gundwin bounty (West Potomac Park)."
+      ],
+      "source": "https://www.ratblastards.com/guides/scout-objectives",
+      "sourceName": "Rat Blastards (checked 16 Dec 2026); Destructoid, 15 Dec 2026"
     }
   ],
   "climax": {
