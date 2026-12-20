@@ -127,48 +127,95 @@ def tag_attr(tag, name):
     return unescape(match.group(1)) if match else ""
 
 
-def parse(html_text):
+def parse_date(html_text):
     date_match = re.search(
         r'Loot date</span>\s*<strong><time datetime="(\d{4}-\d{2}-\d{2})"',
         html_text,
     )
+    if date_match:
+        return date_match.group(1)
+    share = re.search(r"Date:\s*(\d{4}-\d{2}-\d{2})", html_text)
+    if share:
+        return share.group(1)
+    picked = re.search(
+        r'<input\b[^>]*\btype="date"[^>]*\bvalue="(\d{4}-\d{2}-\d{2})"',
+        html_text,
+    ) or re.search(
+        r'<input\b[^>]*\bvalue="(\d{4}-\d{2}-\d{2})"[^>]*\btype="date"',
+        html_text,
+    )
+    return picked.group(1) if picked else ""
+
+
+def parse_week(html_text):
     week = re.search(
         r'Rotation week</span>\s*<strong><time datetime="(\d{4}-\d{2}-\d{2})">.*?'
         r'<time datetime="(\d{4}-\d{2}-\d{2})">',
         html_text,
         re.S,
     )
+    if not week:
+        week = re.search(
+            r'Weekly Escalation Rotation</span>\s*<span>\s*'
+            r'<time datetime="(\d{4}-\d{2}-\d{2})">.*?'
+            r'<time datetime="(\d{4}-\d{2}-\d{2})">',
+            html_text,
+            re.S,
+        )
+    if not week:
+        return "", ""
+    return week.group(1), week.group(2)
+
+
+def row_priority(attrs, body):
+    if "priority-row" in attrs or "is-priority" in attrs or "priority-mark" in body:
+        return True
+    return bool(re.search(r'class="[^"]*\btl-tag\b[^"]*"[^>]*>\s*Priority\b', body))
+
+
+def parse_missions(html_text):
     table = re.search(
-        r'aria-label="Escalation target loot and history"(.*?)</table>',
+        r'aria-label="Escalation (?:missions, )?target loot and history"(.*?)</table>',
         html_text,
         re.S,
     )
     missions = []
-    if table:
-        for cls, body in re.findall(r'<tr class="([^"]*)">(.*?)</tr>', table.group(1), re.S):
-            mission = re.search(r'data-label="Mission".*?<span>([^<]+)</span>', body, re.S)
-            faction_tag = re.search(r'<img[^>]*class="tl-faction-icon"[^>]*>', body)
-            loot_tag = re.search(r'<img[^>]*\bdata-loot="[^"]*"[^>]*>', body)
-            loot_span = re.search(
-                r'data-label="Target Loot".*?<span>([^<]+)</span>',
-                body,
-                re.S,
-            )
-            if not mission or not (loot_tag or loot_span):
-                continue
-            loot_name = tag_attr(loot_tag, "data-loot") if loot_tag else ""
-            if not loot_name and loot_span:
-                loot_name = unescape(loot_span.group(1))
-            priority = "priority-row" in cls or "priority-mark" in body
-            missions.append({
-                "mission": unescape(mission.group(1)),
-                "faction_src": tag_attr(faction_tag, "src"),
-                "faction_alt": tag_attr(faction_tag, "alt"),
-                "loot": loot_name,
-                "loot_src": tag_attr(loot_tag, "src"),
-                "priority": priority,
-            })
+    if not table:
+        return missions
+    for attrs, body in re.findall(r"<tr\b([^>]*)>(.*?)</tr>", table.group(1), re.S):
+        mission = re.search(r'data-label="Mission".*?<span>([^<]+)</span>', body, re.S)
+        if not mission:
+            mission = re.search(r'class="tl-name".*?<span>([^<]+)</span>', body, re.S)
+        faction_tag = re.search(r'<img[^>]*class="tl-faction-icon"[^>]*>', body)
+        loot_tag = re.search(r'<img[^>]*\bdata-loot="[^"]*"[^>]*>', body)
+        if not loot_tag:
+            loot_tag = re.search(r'<img[^>]*class="[^"]*\btl-ico\b[^"]*"[^>]*>', body)
+        loot_span = re.search(
+            r'data-label="Target Loot".*?<span>([^<]+)</span>',
+            body,
+            re.S,
+        )
+        if not loot_span:
+            loot_span = re.search(r'class="tl-loot-name">([^<]+)', body)
+        if not mission or not (loot_tag or loot_span):
+            continue
+        loot_name = tag_attr(loot_tag, "data-loot") if loot_tag else ""
+        if not loot_name and loot_span:
+            loot_name = unescape(loot_span.group(1))
+        if not loot_name:
+            continue
+        missions.append({
+            "mission": unescape(mission.group(1)),
+            "faction_src": tag_attr(faction_tag, "src"),
+            "faction_alt": tag_attr(faction_tag, "alt"),
+            "loot": loot_name,
+            "loot_src": tag_attr(loot_tag, "src"),
+            "priority": row_priority(attrs, body),
+        })
+    return missions
 
+
+def parse_caches(html_text):
     caches = []
     for label, body in re.findall(
         r'aria-label="(Prototype (?:Gear|Weapon) Cache)"(.*?)</article>',
@@ -184,13 +231,36 @@ def parse(html_text):
             "loot": unescape(loot_span.group(1)),
             "loot_src": tag_attr(loot_tag.group(0) if loot_tag else "", "src"),
         })
+    if len(caches) == 2:
+        return caches
 
+    caches = []
+    for attrs, body in re.findall(r"<tr\b([^>]*)>(.*?)</tr>", html_text, re.S):
+        slot = tag_attr("<tr" + attrs + ">", "data-vendor-slot")
+        if slot not in ("gear", "weapon"):
+            continue
+        loot_span = re.search(r'class="tl-loot-name">([^<]+)', body)
+        if not loot_span:
+            loot_span = re.search(r'class="tl-loot"[^>]*>.*?<span>([^<]+)</span>', body, re.S)
+        if not loot_span:
+            continue
+        loot_tag = re.search(r'<img[^>]*class="[^"]*\btl-ico\b[^"]*"[^>]*>', body)
+        caches.append({
+            "cache": "Prototype Gear Cache" if slot == "gear" else "Prototype Weapon Cache",
+            "loot": unescape(loot_span.group(1)),
+            "loot_src": tag_attr(loot_tag, "src"),
+        })
+    return caches
+
+
+def parse(html_text):
+    week_of, week_end = parse_week(html_text)
     return {
-        "date": date_match.group(1) if date_match else "",
-        "week_of": week.group(1) if week else "",
-        "week_end": week.group(2) if week else "",
-        "missions": missions,
-        "caches": caches,
+        "date": parse_date(html_text),
+        "week_of": week_of,
+        "week_end": week_end,
+        "missions": parse_missions(html_text),
+        "caches": parse_caches(html_text),
     }
 
 
