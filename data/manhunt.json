@@ -1,7 +1,7 @@
 {
   "season": "Year 8 Season 4 — Spearfall",
-  "checked": "2026-12-16",
-  "note": "Scout 1 went live with the season on 26 Nov 2026, Scout 2 on 1 Dec 2026, and Scout 3 on 8 Dec 2026. Scout 1 is cross-checked between Rat Blastards and KeenGamer, Scout 2 between Destructoid and Prima Games, and Scout 3 between Rat Blastards and Destructoid. Scout 4 (HVT 1) went live on 15 Dec 2026 and is cross-checked between Rat Blastards and Destructoid. The total number of Scouts and the climax task have not been published yet.",
+  "checked": "2026-12-23",
+  "note": "Scout 1 went live with the season on 26 Nov 2026, Scout 2 on 1 Dec 2026, and Scout 3 on 8 Dec 2026. Scout 1 is cross-checked between Rat Blastards and KeenGamer, Scout 2 between Destructoid and Prima Games, and Scout 3 between Rat Blastards and Destructoid. Scout 4 (HVT 1) went live on 15 Dec 2026 and is cross-checked between Rat Blastards and Destructoid. Scout 5 went live on 22 Dec 2026 and is cross-checked between Rat Blastards and Destructoid. The total number of Scouts and the climax task have not been published yet.",
   "weeks": [
     {
       "week": 1,
@@ -54,6 +54,19 @@
       ],
       "source": "https://www.ratblastards.com/guides/scout-objectives",
       "sourceName": "Rat Blastards (checked 16 Dec 2026); Destructoid, 15 Dec 2026"
+    },
+    {
+      "week": 5,
+      "scout": "Scout 5",
+      "date": "2026-12-22",
+      "confirmed": "ratblastards+destructoid",
+      "tasks": [
+        "Sell 10 gear items to the vendor at the Campus.",
+        "Complete 2 Rescue Operations.",
+        "Donate 100 supplies to Control Points."
+      ],
+      "source": "https://www.ratblastards.com/guides/scout-objectives",
+      "sourceName": "Rat Blastards (checked 23 Dec 2026); Destructoid, 22 Dec 2026"
     }
   ],
   "climax": {
