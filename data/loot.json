@@ -1,57 +1,57 @@
 {
   "source": "https://prototrack.gg/",
   "sourceName": "ProtoTrack.gg",
-  "lootDate": "2026-12-23",
+  "lootDate": "2026-12-24",
   "weekOf": "2026-12-22",
   "weekEnd": "2026-12-28",
-  "updated": "2026-12-23T16:35",
-  "note": "Escalation targeted loot for 2026-12-23 (rotation week 2026-12-22 to 2026-12-28, daily reset 08:00 UTC). Dark Zone targeted loot is not on the ProtoTrack board.",
+  "updated": "2026-12-24T08:14",
+  "note": "Escalation targeted loot for 2026-12-24 (rotation week 2026-12-22 to 2026-12-28, daily reset 08:00 UTC). Dark Zone targeted loot is not on the ProtoTrack board.",
   "escalations": [
     {
       "mission": "Liberty Island",
       "faction": "Black Tusk",
       "missionIcon": "assets/icons/factions/black-tusk.png",
-      "loot": "Gear Mods",
-      "kind": "unknown",
-      "slug": "",
-      "icon": "assets/icons/loot/generic.svg"
+      "loot": "Rigger",
+      "kind": "gearset",
+      "slug": "rigger",
+      "icon": "assets/icons/gearsets/rigger.png"
     },
     {
       "mission": "Potomac Event Center",
       "faction": "Outcasts",
       "missionIcon": "assets/icons/factions/outcasts.png",
-      "loot": "Brazos de Arcabuz",
+      "loot": "Habsburg Guard",
       "kind": "brand",
-      "slug": "brazos",
-      "icon": "assets/icons/brands/brazos.png"
+      "slug": "habsburg",
+      "icon": "assets/icons/brands/habsburg.png"
     },
     {
       "mission": "American History Museum",
-      "faction": "True Sons",
-      "missionIcon": "assets/icons/factions/true-sons.png",
-      "loot": "Aegis",
-      "kind": "gearset",
-      "slug": "aegis",
-      "icon": "assets/icons/gearsets/aegis.png"
-    },
-    {
-      "mission": "Jefferson Plaza",
-      "faction": "True Sons",
-      "missionIcon": "assets/icons/factions/true-sons.png",
-      "loot": "Unit Alloys",
-      "kind": "brand",
-      "slug": "unit-alloys",
-      "icon": "assets/icons/brands/unit-alloys.png",
-      "priority": true
-    },
-    {
-      "mission": "Air & Space Museum",
       "faction": "True Sons",
       "missionIcon": "assets/icons/factions/true-sons.png",
       "loot": "Sokolov Concern",
       "kind": "brand",
       "slug": "sokolov",
       "icon": "assets/icons/brands/sokolov.png"
+    },
+    {
+      "mission": "Jefferson Plaza",
+      "faction": "True Sons",
+      "missionIcon": "assets/icons/factions/true-sons.png",
+      "loot": "Gloves",
+      "kind": "slot",
+      "slug": "gloves",
+      "icon": "assets/icons/caches/gloves.png"
+    },
+    {
+      "mission": "Air & Space Museum",
+      "faction": "True Sons",
+      "missionIcon": "assets/icons/factions/true-sons.png",
+      "loot": "Aces & Eights",
+      "kind": "gearset",
+      "slug": "aces-and-eights",
+      "icon": "assets/icons/gearsets/aces-and-eights.png",
+      "priority": true
     }
   ],
   "protoCaches": [
@@ -66,10 +66,10 @@
     {
       "cache": "Prototype Weapon Cache",
       "cacheIcon": "assets/icons/loot/generic.svg",
-      "loot": "Rifles",
+      "loot": "Shotguns",
       "kind": "weapon",
-      "slug": "rifle",
-      "icon": "assets/icons/weapons/rifle.png"
+      "slug": "shotgun",
+      "icon": "assets/icons/weapons/shotgun.png"
     }
   ],
   "darkZone": [
