@@ -1,56 +1,57 @@
 {
   "source": "https://prototrack.gg/",
   "sourceName": "ProtoTrack.gg",
-  "lootDate": "2026-12-24",
+  "lootDate": "2026-12-25",
   "weekOf": "2026-12-22",
   "weekEnd": "2026-12-28",
-  "updated": "2026-12-24T08:14",
-  "note": "Escalation targeted loot for 2026-12-24 (rotation week 2026-12-22 to 2026-12-28, daily reset 08:00 UTC). Dark Zone targeted loot is not on the ProtoTrack board.",
+  "updated": "2026-12-25T08:03",
+  "note": "Escalation targeted loot for 2026-12-25 (rotation week 2026-12-22 to 2026-12-28, daily reset 08:00 UTC). Dark Zone targeted loot is on the ProtoTrack board.",
   "escalations": [
     {
       "mission": "Liberty Island",
       "faction": "Black Tusk",
       "missionIcon": "assets/icons/factions/black-tusk.png",
-      "loot": "Rigger",
+      "loot": "Concentrated Company",
       "kind": "gearset",
-      "slug": "rigger",
-      "icon": "assets/icons/gearsets/rigger.png"
+      "slug": "concentrated-company",
+      "icon": "assets/icons/gearsets/concentrated-company.png",
+      "priority": true
     },
     {
       "mission": "Potomac Event Center",
       "faction": "Outcasts",
       "missionIcon": "assets/icons/factions/outcasts.png",
-      "loot": "Habsburg Guard",
-      "kind": "brand",
-      "slug": "habsburg",
-      "icon": "assets/icons/brands/habsburg.png"
+      "loot": "Core Strength",
+      "kind": "gearset",
+      "slug": "core-strength",
+      "icon": "assets/icons/gearsets/core-strength.png"
     },
     {
       "mission": "American History Museum",
       "faction": "True Sons",
       "missionIcon": "assets/icons/factions/true-sons.png",
-      "loot": "Sokolov Concern",
+      "loot": "Uzina Getica",
       "kind": "brand",
-      "slug": "sokolov",
-      "icon": "assets/icons/brands/sokolov.png"
+      "slug": "uzina-getica",
+      "icon": "assets/icons/brands/uzina-getica.png"
     },
     {
       "mission": "Jefferson Plaza",
       "faction": "True Sons",
       "missionIcon": "assets/icons/factions/true-sons.png",
-      "loot": "Gloves",
-      "kind": "slot",
-      "slug": "gloves",
-      "icon": "assets/icons/caches/gloves.png"
+      "loot": "Lengmo",
+      "kind": "brand",
+      "slug": "lengmo",
+      "icon": "assets/icons/brands/lengmo.png"
     },
     {
       "mission": "Air & Space Museum",
       "faction": "True Sons",
       "missionIcon": "assets/icons/factions/true-sons.png",
-      "loot": "Aces & Eights",
+      "loot": "Heartbreaker",
       "kind": "gearset",
-      "slug": "aces-and-eights",
-      "icon": "assets/icons/gearsets/aces-and-eights.png",
+      "slug": "heartbreaker",
+      "icon": "assets/icons/gearsets/heartbreaker.png",
       "priority": true
     }
   ],
@@ -58,10 +59,10 @@
     {
       "cache": "Prototype Gear Cache",
       "cacheIcon": "assets/icons/loot/generic.svg",
-      "loot": "Chest Pieces",
+      "loot": "Kneepads",
       "kind": "slot",
-      "slug": "chest",
-      "icon": "assets/icons/caches/chest.png"
+      "slug": "kneepads",
+      "icon": "assets/icons/caches/kneepads.png"
     },
     {
       "cache": "Prototype Weapon Cache",
@@ -75,23 +76,26 @@
   "darkZone": [
     {
       "map": "DZ East",
-      "loot": "confirm in-game",
-      "kind": "unknown",
-      "icon": "",
+      "loot": "Fenris Group AB",
+      "kind": "brand",
+      "slug": "fenris",
+      "icon": "assets/icons/brands/fenris.png",
       "badge": ""
     },
     {
       "map": "DZ South",
-      "loot": "confirm in-game",
-      "kind": "unknown",
-      "icon": "",
+      "loot": "Petrov Defense Group",
+      "kind": "brand",
+      "slug": "petrov",
+      "icon": "assets/icons/brands/petrov.png",
       "badge": ""
     },
     {
       "map": "DZ West",
-      "loot": "confirm in-game",
-      "kind": "unknown",
-      "icon": "",
+      "loot": "Belstone Armory",
+      "kind": "brand",
+      "slug": "belstone",
+      "icon": "assets/icons/brands/belstone.png",
       "badge": ""
     }
   ]
